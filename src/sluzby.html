@@ -1,0 +1,23 @@
+{% extends "_base.html" %}
+{% import "_komponenty.html" as k with context %}
+{% set titulek = 'Služby' %}
+{% set popis = 'Marek Odrobina pomáhá firmám i jednotlivcům dostat peníze do kondice: ceny, faktury, neplatiči, smlouvy i rodinný rozpočet.' %}
+{% set s = data.sluzby %}
+{% block obsah %}
+{{ k.uvod('S čím vám můžu pomoct', 'Podnikatelé i lidé, kteří řeší peníze doma, mají často stejný problém: vydělají dost, a přesto jim nezůstává. Vyberte si, odkud přicházíte.') }}
+<section class="sekce" aria-label="Rozcestník služeb">
+  <div class="obal sluzby-dvojice">
+    {% for klic, href in (('firmy', 'sluzby-pro-firmy'), ('jednotlivci', 'sluzby-pro-jednotlivce')) %}
+    {% set sl = s[klic] %}
+    <a class="cesta cesta--{{ klic }}" href="{{ url(href) }}">
+      <span class="cesta__foto">{{ img(sl.foto, alt='Marek Odrobina', sizes='(min-width: 900px) 42vw, 100vw') }}</span>
+      <span class="cesta__stitek">{{ sl.nazev }}</span>
+      <span class="cesta__titulek">{{ sl.titulek }}</span>
+      <span class="cesta__otazky">{% for p in sl.polozky %}<span>{{ p.otazka }}</span>{% endfor %}</span>
+      <span class="odkaz-sipka">Služby {{ sl.nazev|lower }}</span>
+    </a>
+    {% endfor %}
+  </div>
+</section>
+{{ k.zaver() }}
+{% endblock %}

@@ -1,0 +1,16 @@
+{
+  "znamka": 7,
+  "slabiny": [
+    "Hero na PC (buňka 1) a mobil (obrazovka 2) pořád nejsou opravené. Na PC zůstala v tmavém hero malá miniatura knihy se štítkem „Nová kniha Marka Odrobiny“. Na mobilu je pořád samostatný tmavomodrý pruh s drobnou knížkou. Oprava: mobilní pruh úplně zrušit. Na PC štítek nahradit velkou 3D maketou knihy z PNG 4500×5800, která přesahuje spodní hranu hero do světlé Kapitoly 1 a odkazuje na Kapitolu 2.",
+    "Citáty z knihy v Kapitolách 1, 2, 4 a 5 (PC buňky 2, 4, 7, 8; mobil 2, 4, 9, 10) pořád chybí. Kapitola 4 už má přepínač nástrojů, ale citát nikde. Oprava: pod nadpis každé z těchto kapitol dát jeden krátký citát z knihy ve stejném stylu jako v Kapitole 3 (kurzíva Literata se svislou modrou linkou vlevo).",
+    "Kapitola 5 Inspirace (PC buňky 8–9, mobil 10–12) pořád není opravená. Vedle blogu zůstal sloupec „Z kanálu Videoprávník“ se 3 videi a odkazem „Všechna videa podle témat →“ a blog má dál 3 články. Souhlas s použitím videí a jejich řazení podle témat jsou v briefu pořád v seznamu „chybí“. Oprava: video sloupec i odkaz z titulky odstranit, blog roztáhnout přes celou šířku a nechat jen 2 karty s perexem."
+  ],
+  "zavazne": [],
+  "silne": [
+    "Kapitola 4 je opravená: test a kalkulačka jsou v jednom panelu s přepínačem, vidět je vždy jen jeden nástroj a na mobilu sekce zabírá zhruba 2 obrazovky místo 4.",
+    "Kapitoly jako v knize (velká serifová číslice 1–6 a nadpis kapitoly) jsou nápad z oboru klienta a drží se v celém webu. Je to světlý editorial v klientově modré paletě s logem „O s pírkem“ vlevo v hlavičce.",
+    "Obsah sedí na brief: ceny knihy (249/399 Kč, škrtnuté 449/898 Kč) i reference Táni, Jirky a Lýdie jsou doložené. Všechny fotky jsou z Markova brand focení. Nic nepřetéká na žádné ze 6 šířek a kontakt jsem@marekodrobina.cz je v závěrečné výzvě i v patičce."
+  ],
+  "verdikt": "Opravená je jen Kapitola 4 (jeden panel s přepínačem). Hero s malou knížkou, chybějící citáty v Kapitolách 1, 2, 4 a 5 a video sloupec s 3 články v Inspiraci zůstaly, takže známka zůstává 7 a web je potřeba ještě opravit.",
+  "_hash": "3055647a29ccd82877b4b587011e3057a69637e0"
+}
